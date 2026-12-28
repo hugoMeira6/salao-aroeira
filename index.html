@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Salão Aroeira</title>
+<meta name="description" content="Corte, cor e cuidado em Recife, com horário marcado pelo WhatsApp.">
+<!-- Projeto demonstrativo: a linha abaixo impede que o Google liste um salão que não existe. APAGUE em site de cliente. -->
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:title" content="Salão Aroeira"><meta property="og:description" content="Corte, cor e cuidado em Recife, com horário marcado pelo WhatsApp.">
+<meta property="og:url" content="https://salao-aroeira.pages.dev/"><meta property="og:image" content="https://salao-aroeira.pages.dev/previa.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%239c4a28'/%3E%3Cpath d='M12 46C12 22 28 12 52 12C54 36 38 52 12 46Z' fill='%23f5f0e1'/%3E%3Cpath d='M10 54L38 26' stroke='%239c4a28' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&family=Karla:wght@400;600;700&display=swap">
+<style>
+/* Cores e fontes do guia "Terra e barro" (Trato Fino). --botao e --suave foram escurecidos para o texto ficar legível. */
+:root{color-scheme:light;--creme:#f5f0e1;--papel:#fbf8ef;--areia:#d4c4a8;--terra:#c67b5c;--barro:#a9552f;--barro2:#8a4023;--botao:#9c4a28;--botao2:#7f3a1e;--oliva:#6b7b3c;--oliva2:#4a5628;--folha:#3e4a22;--madeira:#8b5a34;--baga:#c93a50;--baga2:#a82740;--rosa:#f3b9b4;--tinta:#3f2a1d;--suave:#6c5b4e;--linha:#ddd6c8;--borda:#8f7a62;--titulo:Fraunces,Georgia,serif;--texto:Karla,system-ui,sans-serif;
+--grao:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .12 0 0 0 0 .06 0 0 0 .5 -.12'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.45'/%3E%3C/svg%3E")}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;overflow-x:clip}
+body{margin:0;background:var(--creme);color:var(--tinta);font:17px/1.55 var(--texto);overflow-x:clip}
+h1,h2,h3{font-family:var(--titulo);font-weight:500;line-height:1.08;margin:0;overflow-wrap:break-word;text-wrap:balance}
+h2{font-size:clamp(32px,5vw,50px)}h3{font-size:25px}p{margin:0}
+.faixa{padding:clamp(56px,8vw,104px) max(20px,calc((100vw - 1180px)/2))}@supports(width:1cqw){.faixa{padding-inline:max(20px,calc((100% - 1180px)/2))}}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 28px;border-radius:999px;background:var(--botao);color:var(--papel);font-weight:700;text-decoration:none;text-align:center}
+.bt:hover{background:var(--botao2)}.bt:active{transform:translateY(1px)}
+:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
+.c-areia{fill:var(--areia)}.c-terra{fill:var(--terra)}.c-terra2{fill:var(--barro)}.c-barro{fill:var(--barro)}.c-barro2{fill:var(--barro2)}.c-creme{fill:var(--papel)}.c-madeira{fill:var(--madeira)}.c-tinta{fill:var(--tinta)}.c-sombra{fill:var(--tinta);opacity:.22}.f1{fill:var(--folha)}.f2{fill:var(--oliva2)}.hs{fill:none;stroke:var(--folha);stroke-linecap:round}.b1{fill:var(--baga)}.b2{fill:var(--baga2)}.b3{fill:var(--rosa)}.l-creme{stroke:var(--papel)}.l-luz{stroke:var(--terra);stroke-linecap:round}.l-barro{stroke:var(--terra);stroke-linecap:round}.l-tinta{stroke:var(--tinta)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.topo{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:28px;padding:10px max(20px,calc((100% - 1180px)/2));background:var(--creme);border-bottom:1px solid var(--linha)}
+.marca{margin-right:auto;font:500 23px/1 var(--titulo);color:var(--tinta);text-decoration:none;padding:12px 0;white-space:nowrap}
+.topo nav{display:flex;gap:26px}.topo nav a{color:var(--tinta);text-decoration:none;padding:10px 0}.topo nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.topo .bt{min-height:44px;padding:8px 20px}
+@media(max-width:820px){.topo nav{display:none}}
+.abre{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);min-height:min(700px,calc(100svh - 66px))}
+.abre>div{align-self:center;padding:48px 48px 48px max(20px,calc((100vw - 1180px)/2))}
+h1{font-size:clamp(42px,5.6vw,72px)}.abre p{font-size:19px;max-width:32ch;margin:22px 0 32px;color:var(--suave)}
+.quadro{position:relative;background:var(--oliva);overflow:hidden}.quadro::after,.passos::after{content:"";position:absolute;inset:0;background:var(--grao);opacity:.35;pointer-events:none}
+.arte{position:absolute;inset:0;width:100%;height:100%;display:block}
+@media(max-width:760px){.abre{grid-template-columns:minmax(0,1fr);min-height:0}.abre>div{padding:36px 20px 32px}.abre p{margin:16px 0 24px;font-size:18px}.quadro{height:min(112vw,480px)}}
+</style>
+<header class="topo"><a class="marca" href="#inicio">Salão Aroeira</a><nav aria-label="Principal"><a href="#servicos">Serviços</a><a href="#atendimento">Atendimento</a><a href="#duvidas">Dúvidas</a><a href="#local">Endereço</a></nav><a class="bt" href="#agendar">Agendar</a></header>
+<main>
+<section class="abre" id="inicio"><div><h1>Cabelo bem cuidado, sem correria</h1><p>Corte, cor e cuidado em Recife, com hora marcada só para você.</p><a class="bt" href="#agendar">Agendar horário</a></div><div class="quadro" style="padding:0;align-self:stretch"><svg class="arte" viewBox="0 0 720 760" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Ilustração de um vaso de barro com ramos de aroeira e pimenta-rosa, ao lado de um pente de madeira e um pote de creme">
+<defs><g id="fo"><path d="M0 0H128" class="hs" stroke-width="3"/><g transform="translate(26 0)rotate(-58)scale(1.02)"><path d="M0 0C10 -13 38 -14 56 0C38 14 10 13 0 0Z" class="f1"/><path d="M0 0C10 -13 38 -14 56 0Z" class="f2"/></g><g transform="translate(26 0)rotate(58)scale(1.02)"><path d="M0 0C10 -13 38 -14 56 0C38 14 10 13 0 0Z" class="f1"/><path d="M0 0C10 -13 38 -14 56 0Z" class="f2"/></g><g transform="translate(54 0)rotate(-54)scale(0.93)"><path d="M0 0C10 -13 38 -14 56 0C38 14 10 13 0 0Z" class="f1"/><path d="M0 0C10 -13 38 -14 56 0Z" class="f2"/></g><g transform="translate(54 0)rotate(54)scale(0.93)"><path d="M0 0C10 -13 38 -14 56 0C38 14 10 13 0 0Z" class="f1"/><path d="M0 0C10 -13 38 -14 56 0Z" class="f2"/></g><g transform="translate(82 0)rotate(-50)scale(0.84)"><path d="M0 0C10 -13 38 -14 56 0C38 14 10 13 0 0Z" class="f1"/><path d="M0 0C10 -13 38 -14 56 0Z" class="f2"/></g><g transform="translate(82 0)rotate(50)scale(0.84)"><path d="M0 0C10 -13 38 -14 56 0C38 14 10 13 0 0Z" class="f1"/><path d="M0 0C10 -13 38 -14 56 0Z" class="f2"/></g><g transform="translate(108 0)rotate(-46)scale(0.75)"><path d="M0 0C10 -13 38 -14 56 0C38 14 10 13 0 0Z" class="f1"/><path d="M0 0C10 -13 38 -14 56 0Z" class="f2"/></g><g transform="translate(108 0)rotate(46)scale(0.75)"><path d="M0 0C10 -13 38 -14 56 0C38 14 10 13 0 0Z" class="f1"/><path d="M0 0C10 -13 38 -14 56 0Z" class="f2"/></g><g transform="translate(124 0)scale(.95)"><path d="M0 0C10 -13 38 -14 56 0C38 14 10 13 0 0Z" class="f1"/><path d="M0 0C10 -13 38 -14 56 0Z" class="f2"/></g></g><g id="ba"><path d="M0 0C4 40 -4 70 -2 104" class="hs" stroke-width="2.5"/><circle cx="0" cy="18" r="9.5" class="b1"/><circle cx="-3" cy="15" r="2.6" class="b3"/><circle cx="-13" cy="30" r="9.5" class="b2"/><circle cx="-16" cy="27" r="2.6" class="b3"/><circle cx="12" cy="34" r="9.5" class="b1"/><circle cx="9" cy="31" r="2.6" class="b3"/><circle cx="-3" cy="44" r="9.5" class="b1"/><circle cx="-6" cy="41" r="2.6" class="b3"/><circle cx="-22" cy="48" r="9.5" class="b2"/><circle cx="-25" cy="45" r="2.6" class="b3"/><circle cx="20" cy="52" r="9.5" class="b1"/><circle cx="17" cy="49" r="2.6" class="b3"/><circle cx="6" cy="60" r="9.5" class="b1"/><circle cx="3" cy="57" r="2.6" class="b3"/><circle cx="-12" cy="64" r="9.5" class="b2"/><circle cx="-15" cy="61" r="2.6" class="b3"/><circle cx="-26" cy="68" r="9.5" class="b1"/><circle cx="-29" cy="65" r="2.6" class="b3"/><circle cx="18" cy="72" r="9.5" class="b1"/><circle cx="15" cy="69" r="2.6" class="b3"/><circle cx="0" cy="78" r="9.5" class="b2"/><circle cx="-3" cy="75" r="2.6" class="b3"/><circle cx="-14" cy="86" r="9.5" class="b1"/><circle cx="-17" cy="83" r="2.6" class="b3"/><circle cx="10" cy="92" r="9.5" class="b1"/><circle cx="7" cy="89" r="2.6" class="b3"/><circle cx="-2" cy="104" r="9.5" class="b2"/><circle cx="-5" cy="101" r="2.6" class="b3"/></g><clipPath id="cv"><path d="M300 388H424C420 430 520 462 520 556C520 636 452 676 362 676S204 636 204 556C204 462 304 430 300 388Z"/></clipPath></defs>
+<circle cx="372" cy="318" r="262" class="c-areia"/>
+<rect x="-600" y="622" width="1920" height="400" class="c-terra"/><rect x="-600" y="622" width="1920" height="9" class="c-terra2"/>
+<path d="M330 676H640C660 676 660 662 640 660L480 640Z" class="c-sombra"/>
+<path d="M352 392C340 290 300 180 190 96" class="hs" stroke-width="6"/><use href="#fo" transform="translate(319 262)rotate(-61)scale(0.92)"/><use href="#fo" transform="translate(291 207)rotate(-173)scale(0.82)"/><use href="#fo" transform="translate(253 155)rotate(-79)scale(0.72)"/><use href="#fo" transform="translate(190 96)rotate(-143)scale(.72)"/><path d="M364 392C372 270 410 150 520 70" class="hs" stroke-width="6"/><use href="#fo" transform="translate(393 242)rotate(-122)scale(0.92)"/><use href="#fo" transform="translate(420 183)rotate(-9)scale(0.82)"/><use href="#fo" transform="translate(457 128)rotate(-102)scale(0.72)"/><use href="#fo" transform="translate(520 70)rotate(-36)scale(.72)"/><path d="M372 394C420 320 500 270 612 262" class="hs" stroke-width="6"/><use href="#fo" transform="translate(449 315)rotate(18)scale(0.92)"/><use href="#fo" transform="translate(493 291)rotate(-76)scale(0.82)"/><use href="#fo" transform="translate(543 273)rotate(37)scale(0.72)"/><use href="#fo" transform="translate(612 262)rotate(-4)scale(.72)"/><path d="M346 396C300 330 230 300 120 306" class="hs" stroke-width="6"/><use href="#fo" transform="translate(274 332)rotate(-205)scale(0.92)"/><use href="#fo" transform="translate(234 316)rotate(-112)scale(0.82)"/><use href="#fo" transform="translate(187 307)rotate(-226)scale(0.72)"/><use href="#fo" transform="translate(120 306)rotate(177)scale(.72)"/><use href="#ba" transform="translate(252 150)rotate(6)scale(1)"/><use href="#ba" transform="translate(446 130)rotate(-6)scale(1.05)"/><use href="#ba" transform="translate(520 280)rotate(-4)scale(1.1)"/><use href="#ba" transform="translate(214 312)rotate(5)scale(1.05)"/><use href="#ba" transform="translate(330 230)rotate(3)scale(0.8)"/>
+<g clip-path="url(#cv)"><rect x="190" y="380" width="340" height="300" class="c-barro"/><path d="M420 380C410 440 470 470 462 560C456 640 400 680 340 690H540V380Z" class="c-barro2"/><path d="M200 520C290 548 430 548 524 520V538C430 566 290 566 200 538Z" class="c-creme"/><path d="M196 566l24-14 24 26 24-24 26 28 26-26 28 28 28-28 28 26 28-28 26 24 26-28 30 24" fill="none" class="l-creme" stroke-width="5"/><path d="M236 500C244 462 296 446 308 418" fill="none" class="l-luz" stroke-width="10"/></g>
+<rect x="290" y="376" width="144" height="22" rx="11" class="c-barro"/><path d="M400 376H423a11 11 0 0 1 0 22H400Z" class="c-barro2"/>
+<g><path d="M546 716H690C704 716 700 704 684 700H560Z" class="c-sombra"/><rect x="530" y="628" width="132" height="88" rx="16" class="c-creme"/><path d="M622 628H646a16 16 0 0 1 16 16V700a16 16 0 0 1-16 16H622Z" class="c-areia"/><rect x="522" y="600" width="148" height="34" rx="9" class="c-barro"/><path d="M626 600H661a9 9 0 0 1 9 9V625a9 9 0 0 1-9 9H626Z" class="c-barro2"/><path d="M572 688C566 664 590 654 604 652C606 672 594 690 572 688Z" class="f1"/></g>
+<g transform="translate(66 690)rotate(-9)"><g class="c-sombra" transform="translate(5 7)"><rect width="160" height="28" rx="12"/><rect x="0" y="22" width="6" height="42" rx="3"/><rect x="11" y="22" width="6" height="42" rx="3"/><rect x="22" y="22" width="6" height="42" rx="3"/><rect x="33" y="22" width="6" height="42" rx="3"/><rect x="44" y="22" width="6" height="42" rx="3"/><rect x="55" y="22" width="6" height="42" rx="3"/><rect x="66" y="22" width="6" height="42" rx="3"/><rect x="77" y="22" width="6" height="42" rx="3"/><rect x="88" y="22" width="6" height="42" rx="3"/><rect x="99" y="22" width="6" height="42" rx="3"/><rect x="110" y="22" width="6" height="42" rx="3"/><rect x="121" y="22" width="6" height="42" rx="3"/><rect x="132" y="22" width="6" height="42" rx="3"/><rect x="143" y="22" width="6" height="42" rx="3"/><rect x="154" y="22" width="6" height="42" rx="3"/></g><g class="c-madeira"><rect width="160" height="28" rx="12"/><rect x="0" y="22" width="6" height="42" rx="3"/><rect x="11" y="22" width="6" height="42" rx="3"/><rect x="22" y="22" width="6" height="42" rx="3"/><rect x="33" y="22" width="6" height="42" rx="3"/><rect x="44" y="22" width="6" height="42" rx="3"/><rect x="55" y="22" width="6" height="42" rx="3"/><rect x="66" y="22" width="6" height="42" rx="3"/><rect x="77" y="22" width="6" height="42" rx="3"/><rect x="88" y="22" width="6" height="42" rx="3"/><rect x="99" y="22" width="6" height="42" rx="3"/><rect x="110" y="22" width="6" height="42" rx="3"/><rect x="121" y="22" width="6" height="42" rx="3"/><rect x="132" y="22" width="6" height="42" rx="3"/><rect x="143" y="22" width="6" height="42" rx="3"/><rect x="154" y="22" width="6" height="42" rx="3"/></g><path d="M14 9H146" class="l-luz" stroke-width="4"/></g>
+</svg></div></section>
+
+<style>
+.servs{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.servs li{display:flex;flex-direction:column;border-radius:16px;padding:24px;color:var(--papel);background:var(--k)}
+.servs svg{width:112px;height:112px;margin-bottom:28px}.servs li>div{flex:1}.servs p{margin-top:6px}
+.servs .pr{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:0 12px;margin-top:16px}.pr b{font:500 28px/1.2 var(--titulo)}.pr small{font:400 15px var(--texto)}
+.servs a{display:flex;align-items:center;justify-content:center;min-height:46px;margin-top:18px;border-radius:999px;border:1.5px solid currentColor;color:inherit;font-weight:700;text-decoration:none}
+.servs a:hover{background:var(--papel);color:var(--tinta);border-color:var(--papel)}.servs a:focus-visible{outline-color:currentColor}
+.k1{--k:var(--barro)}.k2{--k:#5f6d35}.k3{--k:var(--tinta)}.k4{--k:var(--oliva2)}.k5,.k6{color:var(--tinta)!important}.k5{--k:var(--areia)}.k6{--k:#d99a7d}
+@media(max-width:900px){.servs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.servs{grid-template-columns:minmax(0,1fr);gap:12px;margin-top:28px}.servs li{display:grid;grid-template-columns:76px minmax(0,1fr);gap:0 18px;padding:20px}.servs svg{width:76px;height:76px;margin:0}.servs a{grid-column:1/-1}.servs .pr{margin-top:10px}}
+</style>
+<section class="faixa" id="servicos"><h2>Serviços e preços</h2><ul class="servs"><li class="k1"><svg viewBox="0 0 120 120" aria-hidden="true"><g transform="rotate(28 60 60)"><path d="M55 8C60 8 63 14 63 20L66 72H56L50 16C50 11 52 8 55 8Z" class="c-creme"/><path d="M65 8C60 8 57 14 57 20L54 72H64L70 16C70 11 68 8 65 8Z" class="c-areia"/><circle cx="60" cy="62" r="4" class="c-tinta"/><circle cx="45" cy="90" r="14" fill="none" class="l-creme" stroke-width="8"/><circle cx="75" cy="90" r="14" fill="none" class="l-creme" stroke-width="8"/></g></svg><div><h3>Corte</h3><p>Lavagem, corte e finalização</p><p class="pr"><b>R$ 90</b><span>1 h</span></p></div><a href="#dia" data-id="corte" data-nome="Corte" data-min="60" aria-label="Agendar Corte">Agendar</a></li><li class="k2"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M62 62L74 104C76 111 62 114 60 107L50 66Z" class="c-barro2"/><path d="M20 40C20 24 34 18 48 18C70 18 86 28 104 30V56C86 58 70 70 48 70C32 70 20 60 20 40Z" class="c-creme"/><path d="M20 44C20 60 32 70 48 70C70 70 86 58 104 56V44Z" class="c-areia"/><circle cx="44" cy="44" r="13" class="c-barro"/><path d="M36 44H52M44 36V52" class="l-creme" stroke-width="3"/></svg><div><h3>Escova</h3><p>Lisa ou com movimento</p><p class="pr"><b>R$ 60</b><span>45 min</span></p></div><a href="#dia" data-id="escova" data-nome="Escova" data-min="45" aria-label="Agendar Escova">Agendar</a></li><li class="k3"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M20 62H92C92 90 76 102 56 102S20 90 20 62Z" class="c-creme"/><path d="M66 62H92C92 90 76 102 56 102C70 94 70 74 66 62Z" class="c-areia"/><ellipse cx="56" cy="62" rx="36" ry="10" class="b1"/><path d="M62 60L88 14C91 9 101 14 98 20L74 64Z" class="c-madeira"/><path d="M58 52L78 63L68 74C60 74 54 68 52 62Z" class="b2"/></svg><div><h3>Coloração</h3><p>Raiz ou cabelo inteiro</p><p class="pr"><b><small>a partir de </small>R$ 180</b><span>2 h</span></p></div><a href="#dia" data-id="cor" data-nome="Coloração" data-min="120" aria-label="Agendar Coloração">Agendar</a></li><li class="k4"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M60 12C80 40 92 56 92 74A32 32 0 0 1 28 74C28 56 40 40 60 12Z" class="c-creme"/><path d="M60 12C80 40 92 56 92 74A32 32 0 0 1 60 106C76 92 74 50 60 12Z" class="c-areia"/><path d="M42 74C42 86 48 92 56 95" fill="none" class="l-barro" stroke-width="5"/></svg><div><h3>Hidratação</h3><p>Máscara e massagem no couro</p><p class="pr"><b>R$ 80</b><span>50 min</span></p></div><a href="#dia" data-id="hidra" data-nome="Hidratação" data-min="50" aria-label="Agendar Hidratação">Agendar</a></li><li class="k5"><svg viewBox="0 0 120 120" aria-hidden="true"><rect x="46" y="10" width="28" height="48" rx="8" class="c-tinta"/><path d="M34 64C34 56 42 54 60 54S86 56 86 64V98C86 106 80 110 60 110S34 106 34 98Z" class="b1"/><path d="M68 54C80 55 86 57 86 64V98C86 106 80 110 68 110Z" class="b2"/><path d="M44 70V92" class="l-creme" stroke-width="5"/></svg><div><h3>Manicure</h3><p>Cutilagem e esmaltação</p><p class="pr"><b>R$ 40</b><span>45 min</span></p></div><a href="#dia" data-id="mani" data-nome="Manicure" data-min="45" aria-label="Agendar Manicure">Agendar</a></li><li class="k6"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M14 46C34 20 76 18 106 40C78 34 44 36 14 46Z" class="c-tinta"/><path d="M22 78C42 58 78 58 98 78C78 96 42 96 22 78Z" class="c-creme"/><circle cx="60" cy="77" r="12" class="c-madeira"/><circle cx="60" cy="77" r="5" class="c-tinta"/><path d="M22 78C42 58 78 58 98 78" fill="none" class="l-tinta" stroke-width="5"/></svg><div><h3>Sobrancelha</h3><p>Desenho com pinça</p><p class="pr"><b>R$ 45</b><span>30 min</span></p></div><a href="#dia" data-id="sobr" data-nome="Sobrancelha" data-min="30" aria-label="Agendar Sobrancelha">Agendar</a></li></ul></section>
+
+<style>
+.marcar{background:var(--areia)}
+.mesa{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px;margin-top:36px;align-items:start}
+.escolha{background:var(--papel);border-radius:16px;padding:clamp(20px,3vw,36px)}
+fieldset{border:0;margin:0 0 32px;padding:0}legend{font:500 23px/1.2 var(--titulo);padding:0;margin-bottom:14px}
+.ops{display:flex;flex-wrap:wrap;gap:8px}.ops label{position:relative}
+.ops input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.ops span{display:flex;align-items:center;min-height:46px;padding:8px 18px;border:1.5px solid var(--borda);border-radius:999px;background:var(--papel)}
+.ops input:hover+span{border-color:var(--botao)}.ops input:checked+span{background:var(--botao);border-color:var(--botao);color:var(--papel);font-weight:700}.ops input:focus-visible+span{outline:3px solid var(--tinta);outline-offset:2px}
+#horas .ops{display:grid;grid-template-columns:repeat(auto-fill,minmax(68px,1fr))}#horas .ops span{justify-content:center;padding:8px 4px}#hrs p{font-weight:700;margin:0 0 8px}#hrs .ops{margin-bottom:18px}legend small{font:400 17px var(--texto);color:var(--suave);margin-left:8px}#dia,#horas{scroll-margin-top:90px}
+#aviso{background:var(--botao);color:var(--papel);border-radius:12px;padding:12px 16px;margin-bottom:16px}#aviso.bom{background:var(--oliva2)}.barra{display:none}
+.mes{display:flex;align-items:center;gap:8px;margin-bottom:8px}.mes strong{margin-right:auto;font-size:18px}
+.mes button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--borda);background:none;color:var(--tinta);cursor:pointer;padding:0}.mes button:hover:enabled{border-color:var(--botao)}.mes button:disabled{opacity:.35;cursor:default}.mes svg{width:18px;display:block;margin:auto}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center}.cal small{font-size:14px;color:var(--suave);padding:4px 0}
+.cal button{height:46px;border:0;border-radius:12px;background:var(--creme);color:var(--tinta);font:600 17px var(--texto);cursor:pointer;padding:0}.cal button:hover:enabled{background:var(--areia)}.cal button:disabled{background:none;color:#8d8073;font-weight:400;text-decoration:line-through;cursor:default}.cal button[aria-pressed=true]{background:var(--botao)!important;color:var(--papel)}
+.nota{font-size:15px;color:var(--suave);margin-top:10px}
+#nome{width:100%;height:52px;border:1.5px solid var(--borda);border-radius:12px;background:var(--papel);color:var(--tinta);font:17px var(--texto);padding:0 16px}
+.resumo{position:sticky;top:90px;background:var(--oliva2);color:var(--papel);border-radius:16px;padding:clamp(22px,3vw,36px)}
+.balao{background:var(--papel);color:var(--tinta);border-radius:16px 16px 4px 16px;padding:18px 20px;margin:22px 0;white-space:pre-line;min-height:132px}
+.resumo .bt{width:100%}.resumo :focus-visible{outline-color:var(--papel)}.resumo .nota{color:var(--papel);margin-top:16px}
+@media(max-width:860px){.mesa{grid-template-columns:minmax(0,1fr)}.resumo{position:static}#zap{display:none}.marcar{padding-bottom:0}
+.barra{position:sticky;bottom:0;z-index:4;display:flex;align-items:center;gap:14px;margin:24px -20px 0;padding:10px 20px;background:var(--papel);border-top:1px solid var(--borda)}.barra p{flex:1;font-size:15px;line-height:1.35}.barra b{display:block;font-size:17px}.barra .bt{flex:none;min-height:50px;padding:8px 20px}}
+</style>
+<section class="faixa marcar" id="agendar"><h2>Escolha seu horário</h2>
+<div class="mesa"><form class="escolha" id="form">
+<fieldset><legend>Serviço</legend><div class="ops" id="servs"></div></fieldset>
+<fieldset id="dia"><legend>Dia <small id="para"></small></legend><div class="mes"><strong id="mes" aria-live="polite"></strong><button type="button" id="ant" aria-label="Mês anterior"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3L5 9l6 6"/></svg></button><button type="button" id="prox" aria-label="Próximo mês"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3l6 6-6 6"/></svg></button></div><div class="cal" id="cal"></div><p class="nota" id="fecha">Fechamos aos domingos, às segundas e em feriados.</p></fieldset>
+<fieldset id="horas"><legend>Horário</legend><p id="aviso" role="status" hidden></p><div id="hrs"></div><p class="nota" id="semh" role="status" hidden>Não há mais horários neste dia. Escolha outra data.</p></fieldset>
+<label for="nome" style="font:500 23px/1.2 var(--titulo);display:block;margin-bottom:12px">Seu nome (opcional)</label><input id="nome" autocomplete="given-name" maxlength="60" aria-describedby="priv"><p class="nota" id="priv">Site de demonstração: não precisa usar seu nome real. Pedidos não confirmados são apagados após 30 dias.</p>
+</form>
+<aside class="resumo"><h3>Sua mensagem</h3><p class="balao" id="msg"></p><a class="bt" id="zap" href="#horas">Escolher horário</a><p class="nota">O horário só fica garantido depois que o salão confirmar pelo WhatsApp.</p><noscript><p class="nota">Ative o JavaScript do navegador para agendar por aqui.</p></noscript></aside></div>
+<div class="barra"><p id="barra" role="status"></p><a class="bt" id="zap2" href="#horas">Escolher horário</a></div></section>
+
+<style>
+.passos{position:relative;background:var(--botao);color:var(--papel)}.passos>*{position:relative;z-index:1}
+.passos ol{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.passos svg{width:92px;height:92px;display:block;margin-bottom:20px}.passos h3{margin-bottom:10px;font-size:28px}
+@media(max-width:760px){.passos ol{grid-template-columns:minmax(0,1fr);gap:32px;margin-top:32px}.passos li{display:grid;grid-template-columns:64px minmax(0,1fr);column-gap:20px}.passos svg{width:64px;height:64px;grid-row:1/3;margin:0}}
+</style>
+<section class="faixa passos" id="atendimento"><h2>Como funciona o atendimento</h2><ol>
+<li><svg viewBox="0 0 92 92" aria-hidden="true"><path d="M12 14H80a8 8 0 0 1 8 8V60a8 8 0 0 1-8 8H42L22 84V68H12a8 8 0 0 1-8-8V22a8 8 0 0 1 8-8Z" class="c-creme"/><path d="M22 34H70M22 48H54" class="l-barro" stroke-width="6"/></svg><h3>A gente confirma</h3><p>Você manda a mensagem e o salão responde com a confirmação do horário.</p></li>
+<li><svg viewBox="0 0 92 92" aria-hidden="true"><path d="M14 34H66V58C66 74 56 80 40 80S14 74 14 58Z" class="c-creme"/><path d="M66 40h6a11 11 0 0 1 0 22h-7" fill="none" class="l-creme" stroke-width="6"/><path d="M30 24c-6-8 6-10 0-18M48 24c-6-8 6-10 0-18" fill="none" class="l-barro" stroke-width="5"/></svg><h3>A gente conversa</h3><p>Antes de começar, vemos seu cabelo e combinamos o resultado e o valor final.</p></li>
+<li><svg viewBox="0 0 92 92" aria-hidden="true"><ellipse cx="46" cy="34" rx="28" ry="31" class="c-areia"/><ellipse cx="46" cy="34" rx="21" ry="24" class="c-creme"/><path d="M52 12C66 18 70 42 56 55C58 40 58 26 52 12Z" class="c-areia"/><rect x="40" y="63" width="12" height="27" rx="6" class="c-areia"/></svg><h3>Você sai pronta</h3><p>No fim, explicamos como cuidar em casa para o resultado durar mais.</p></li></ol></section>
+
+<style>
+.duv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:32px 64px}
+details{border-bottom:1px solid var(--areia)}details:first-child{border-top:1px solid var(--areia)}
+summary{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:68px;padding:12px 0;font:500 21px/1.25 var(--titulo);cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:11px;height:11px;border:solid var(--botao);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);margin-right:6px}details[open] summary::after{transform:rotate(225deg)}
+details p{padding:0 32px 24px 0;max-width:62ch}
+@media(max-width:760px){.duv{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="faixa duv" id="duvidas"><h2>Dúvidas frequentes</h2><div>
+<details open><summary>Preciso pagar para reservar?</summary><p>Não. O pagamento é feito no salão, depois do atendimento, por Pix, cartão ou dinheiro.</p></details>
+<details><summary>Posso remarcar ou cancelar?</summary><p>Pode. Avise pelo WhatsApp com pelo menos 4 horas de antecedência para liberarmos o horário.</p></details>
+<details><summary>E se eu me atrasar?</summary><p>Esperamos até 15 minutos. Depois disso, talvez seja preciso remarcar para não atrasar a próxima cliente.</p></details>
+<details><summary>Por que a coloração é “a partir de”?</summary><p>O valor depende do comprimento, do volume e da cor atual do cabelo. Você sabe o preço final antes de começar.</p></details>
+<details><summary>Tenho alergia. Posso colorir o cabelo?</summary><p>Conte para a gente ao agendar. Se você já teve reação a tintura, fale com seu médico antes de marcar.</p></details>
+</div></section>
+
+<style>
+.pe{background:var(--tinta);color:var(--creme)}.pe a{color:inherit}.pe :focus-visible{outline-color:var(--creme)}
+.dados{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px 64px}
+.dados address{font:500 clamp(25px,3vw,34px)/1.3 var(--titulo);margin:22px 0 28px}
+.hs-l{list-style:none;margin:22px 0 0;padding:0}.hs-l li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid #6a5242}
+.fim{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;margin-top:56px;font-size:15px;color:var(--areia)}
+@media(max-width:760px){.dados{grid-template-columns:minmax(0,1fr)}}
+</style>
+</main>
+<footer class="faixa pe" id="local"><div class="dados"><div><h2>Venha nos visitar</h2><address id="ender">Rua das Aroeiras, 100<br>Recife, PE</address><a class="bt" style="background:var(--creme);color:var(--tinta)" href="#agendar">Agendar horário</a></div><div><h3>Horário de funcionamento</h3><ul class="hs-l" id="func"><li><span>Terça a sexta</span><span>9h às 19h</span></li><li><span>Sábado</span><span>8h às 17h</span></li><li><span>Domingo e segunda</span><span>Fechado</span></li></ul></div></div>
+<div class="fim"><span>Salão Aroeira</span><span>Projeto demonstrativo. Salão, endereço e preços fictícios.</span></div></footer>
+
+<script>
+{
+/* ===== TROQUE AQUI OS DADOS DO SALÃO ===== */
+const SALAO={
+  nome:"Salão Aroeira",rua:"Rua das Aroeiras, 100",cidade:"Recife",uf:"PE",
+  whatsapp:"",                       // só números, com 55 e DDD. Ex.: "55819XXXXXXXX". Vazio: o WhatsApp pede para escolher o contato.
+  // Ao mudar horários ou feriados aqui, mude também a função "agendar" no Supabase.
+  abre:{2:[9,19],3:[9,19],4:[9,19],5:[9,19],6:[8,17]},  // 0=domingo ... 6=sábado: [abre, fecha]. Dia fora da lista = fechado.
+  feriados:["01-01","04-21","05-01","09-07","10-12","11-02","11-15","11-20","12-25"], // fechado todo ano (mês-dia)
+  feriadosMoveis:[-48,-47,-2,60],    // dias a partir da Páscoa: Carnaval (seg e ter), Sexta-feira Santa, Corpus Christi
+  folgas:[],                         // dias avulsos. Ex.: ["2027-02-10"]. Com o banco ligado, use a tabela "folgas" do Supabase.
+  diasAdiante:60,                    // até quando dá para agendar
+  antecedenciaMin:60                 // minutos mínimos antes do horário, no mesmo dia
+};
+/* ========================================= */
+// Agenda no Supabase. A chave é pública por natureza: ela só permite ver horários ocupados e pedir um horário.
+const BANCO={url:"https://xjdricfepsjazlwghpbh.supabase.co",chave:"sb_publishable_CdLZA5L-ldJRij31HEhEcA_Wpfnpk6x"};
+let ocup=[],enviando=false,tenta=0;
+// Pedidos feitos neste navegador, por serviço: {d,h,ate,de} valem por 2 horas; "ids" permite trocar de horário sem prender o anterior.
+let meus={};try{meus=JSON.parse(sessionStorage.getItem("pedidos"))||{}}catch{}
+const guarda=()=>{try{sessionStorage.setItem("pedidos",JSON.stringify(meus))}catch{}};
+const meu=()=>{const p=meus[e.s];return p&&p.ate>Date.now()?p:null};
+async function rpc(f,b={}){const r=await fetch(BANCO.url+"/rest/v1/rpc/"+f,{method:"POST",headers:{apikey:BANCO.chave,"Content-Type":"application/json"},body:JSON.stringify(b),signal:AbortSignal.timeout(8000)});if(!r.ok)throw Error(r.status);return r.json()}
+async function carrega(){try{ocup=await rpc("horarios_ocupados");tenta=0}catch{if(tenta<3)setTimeout(atualiza,[3,10,30][tenta++]*1000)}}
+// Busca de novo os horários ocupados: ao voltar para a página, quando a internet volta ou depois de uma falha.
+async function atualiza(){
+  if(enviando)return;
+  const antes=JSON.stringify(ocup),h=e.h;await carrega();
+  if(enviando||JSON.stringify(ocup)===antes)return;
+  ajusta();desenha();if(h&&!e.h)avisa("O horário das "+h+" não está mais disponível. Escolha outro, por favor.");
+}
+const $=i=>document.getElementById(i),p2=n=>String(n).padStart(2,"0");
+const agora=()=>new Date(new Date().toLocaleString("en-US",{timeZone:"America/Recife"}));
+const dia0=d=>new Date(d.getFullYear(),d.getMonth(),d.getDate());
+const chave=d=>d.getFullYear()+"-"+p2(d.getMonth()+1)+"-"+p2(d.getDate());
+const SERV=[...document.querySelectorAll(".servs a")].map(a=>({id:a.dataset.id,nome:a.dataset.nome,min:+a.dataset.min}));
+let e={s:"corte",d:null,h:null},ver;
+const serv=()=>SERV.find(s=>s.id===e.s);
+const deChave=k=>{const[a,m,d]=k.split("-");return new Date(a,m-1,d)};
+function pascoa(a){const g=a%19,c=a/100|0,h=(c-(c>>2)-((8*c+13)/25|0)+19*g+15)%30,i=h-(h/28|0)*(1-(29/(h+1)|0)*((21-g)/11|0)),j=(a+(a>>2)+i+2-c+(c>>2))%7,l=i-j,m=3+((l+40)/44|0);return new Date(a,m-1,l+28-31*(m>>2))}
+function folga(d){
+  const k=chave(d),p=pascoa(d.getFullYear());
+  return SALAO.folgas.includes(k)||SALAO.feriados.includes(k.slice(5))||SALAO.feriadosMoveis.some(n=>chave(new Date(p.getFullYear(),p.getMonth(),p.getDate()+n))===k);
+}
+function horas(d){
+  const f=SALAO.abre[d.getDay()],n=agora(),p=meus[e.s];   // o próprio pedido não bloqueia a cliente; quem decide é o banco
+  if(!f||folga(d))return[];
+  const lim=dia0(n);lim.setDate(lim.getDate()+SALAO.diasAdiante);
+  if(d<dia0(n)||d>lim)return[];
+  const min=chave(d)===chave(n)?n.getHours()*60+n.getMinutes()+SALAO.antecedenciaMin:0,r=[];
+  for(let t=f[0]*60;t+serv().min<=f[1]*60;t+=30){
+    const hm=x=>p2(x/60|0)+":"+p2(x%60),i=chave(d)+"T"+hm(t),z=chave(d)+"T"+hm(t+serv().min);
+    if(t>=min&&!ocup.some(o=>!(p&&o.inicio.slice(0,16)===p.d+"T"+p.h)&&i<o.fim.slice(0,16)&&z>o.inicio.slice(0,16)))r.push(hm(t));
+  }
+  return r;
+}
+function primeiro(){const d=dia0(agora());for(let i=0;i<=SALAO.diasAdiante;i++){if(horas(d).length)return chave(d);d.setDate(d.getDate()+1)}return null}
+function calendario(){
+  const a=ver.getFullYear(),m=ver.getMonth(),n=agora(),fim=dia0(n);fim.setDate(fim.getDate()+SALAO.diasAdiante);
+  $("mes").textContent=ver.toLocaleDateString("pt-BR",{month:"long",year:"numeric"});
+  $("ant").disabled=a===n.getFullYear()&&m===n.getMonth();
+  $("prox").disabled=new Date(a,m+1,1)>fim;
+  let h=["dom","seg","ter","qua","qui","sex","sáb"].map(x=>`<small>${x}</small>`).join("");
+  const ini=$("ant").disabled?Math.max(1,n.getDate()-n.getDay()):1;   // no mês atual, pula as semanas que já passaram
+  h+="<i></i>".repeat(new Date(a,m,ini).getDay());
+  for(let i=ini,u=new Date(a,m+1,0).getDate();i<=u;i++){
+    const d=new Date(a,m,i),k=chave(d),ok=horas(d).length;
+    h+=`<button type="button" data-k="${k}" aria-pressed="${k===e.d}" aria-label="${d.toLocaleDateString("pt-BR",{weekday:"long",day:"numeric",month:"long"})}${ok?"":", indisponível"}"${ok?"":" disabled"}>${i}</button>`;
+  }
+  $("cal").innerHTML=h;
+}
+function desenha(){
+  const hs=e.d?horas(deChave(e.d)):[];
+  if(!hs.includes(e.h))e.h=null;
+  document.querySelectorAll("#servs input").forEach(i=>i.checked=i.value===e.s);
+  calendario();
+  $("para").textContent="para "+serv().nome.toLowerCase();
+  $("hrs").innerHTML=[["Manhã",0,12],["Tarde",12,18],["Noite",18,24]].map(([t,a,b])=>[t,hs.filter(h=>+h.slice(0,2)>=a&&+h.slice(0,2)<b)]).filter(g=>g[1].length).map(([t,g])=>`<p>${t}</p><div class="ops">`+g.map(h=>`<label><input type="radio" name="hora" id="h${h.replace(":","")}" value="${h}"${h===e.h?" checked":""}><span>${h}</span></label>`).join("")+"</div>").join("");
+  $("semh").hidden=!!hs.length;
+  mensagem();
+}
+const dma=k=>k.slice(8)+"/"+k.slice(5,7);
+function troca(){const p=meu();if(!p||!e.h)return"";return p.d===e.d&&p.h===e.h?p.de:`\n\nEste pedido troca o anterior, de ${dma(p.d)} às ${p.h}.`}
+function mensagem(){
+  const nome=$("nome").value.trim(),d=e.d&&deChave(e.d).toLocaleDateString("pt-BR",{weekday:"long",day:"2-digit",month:"2-digit"});
+  const t=`Olá! ${nome?`Aqui é ${nome}. `:""}Gostaria de agendar:\n\nServiço: ${serv().nome}\nDia: ${d||"a escolher"}\nHorário: ${e.h||"a escolher"}${troca()}`;
+  $("msg").textContent=t;
+  const ok=e.d&&e.h,b=document.createElement("b");
+  b.textContent=serv().nome;
+  $("barra").replaceChildren(b,e.d?deChave(e.d).toLocaleDateString("pt-BR",{weekday:"short",day:"2-digit",month:"2-digit"})+(e.h?" às "+e.h:""):"Sem data");
+  for(const z of[$("zap"),$("zap2")]){
+    z.textContent=ok?(z.id==="zap"?"Enviar pelo WhatsApp":"Enviar"):"Escolher horário";
+    z.href=ok?"https://wa.me/"+SALAO.whatsapp+"?text="+encodeURIComponent(t+"\n\nEsse horário está disponível?"):"#horas";
+    if(ok){z.target="_blank";z.rel="noopener";z.setAttribute("aria-label","Enviar pedido pelo WhatsApp")}else{z.removeAttribute("target");z.removeAttribute("aria-label")}
+  }
+}
+// textos de funcionamento e dados para o Google saem da mesma configuração
+function funcionamento(){
+  const N=["domingo","segunda","terça","quarta","quinta","sexta","sábado"],hm=h=>(h|0)+"h"+(h%1?p2(Math.round(h%1*60)):""),g=[];
+  for(const d of[2,3,4,5,6,0,1]){const f=SALAO.abre[d],t=f?hm(f[0])+" às "+hm(f[1]):"Fechado",u=g.at(-1);u&&u.t===t?u.d.push(d):g.push({t,d:[d]})}
+  $("func").innerHTML=g.map(x=>{const a=N[x.d[0]],z=N[x.d.at(-1)],n=x.d.length,q=n<2?a:a+(n===2?" e ":" a ")+z;return`<li><span>${q[0].toUpperCase()+q.slice(1)}</span><span>${x.t}</span></li>`}).join("");
+  const c=[0,1,2,3,4,5,6].filter(d=>!SALAO.abre[d]).map(d=>(d%6?"às ":"aos ")+N[d]+"s");
+  $("fecha").textContent="Fechamos "+(c.length?c.join(", ")+" e ":"")+"em feriados.";
+  $("ender").replaceChildren(SALAO.rua,document.createElement("br"),SALAO.cidade+", "+SALAO.uf);
+  const E=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],h=x=>p2(x|0)+":"+p2(Math.round(x%1*60)),j=document.createElement("script");
+  j.type="application/ld+json";
+  j.textContent=JSON.stringify({"@context":"https://schema.org","@type":"HairSalon",name:SALAO.nome,address:{"@type":"PostalAddress",streetAddress:SALAO.rua,addressLocality:SALAO.cidade,addressRegion:SALAO.uf,addressCountry:"BR"},openingHoursSpecification:Object.entries(SALAO.abre).map(([d,f])=>({"@type":"OpeningHoursSpecification",dayOfWeek:E[d],opens:h(f[0]),closes:h(f[1])}))});
+  document.head.append(j);
+}
+// Ao enviar: confere se o horário ainda vale e, com o banco no ar, reserva antes de abrir o WhatsApp.
+// Sem o banco, o link abre o WhatsApp sozinho.
+function avisa(t,bom){$("aviso").textContent=t;$("aviso").hidden=!t;$("aviso").className=bom?"bom":"";if(t)$("horas").scrollIntoView()}
+async function envia(v){
+  if(!e.h)return;
+  if(enviando){v.preventDefault();return}
+  if(!horas(deChave(e.d)).includes(e.h)){v.preventDefault();ajusta();desenha();avisa("Esse horário não está mais disponível. Escolha outro, por favor.");return}
+  const p=meu(),{s,d,h}=e;
+  if(p&&p.d===d&&p.h===h)return;                                  // já reservado: só reabre o WhatsApp
+  const naoDeu="Não foi possível reservar pelo site. Combine o horário pela mensagem no WhatsApp.";
+  const w=window.open("","_blank");if(!w){avisa(naoDeu);return}
+  v.preventDefault();w.opener=null;enviando=true;
+  const link=$("zap").href,de=troca(),nome=$("nome").value.trim()||null,ids=meus[s]?.ids||[],id=crypto.randomUUID();let r;
+  // O id fica guardado antes do envio: se a resposta se perder, a próxima tentativa libera este pedido.
+  meus[s]={...meus[s],ids:[...ids,id].slice(-10)};guarda();
+  try{r=await rpc("agendar",{p_servico:s,p_inicio:d+"T"+h+":00",p_nome:nome,p_id:id,p_troca:ids})}catch{r="falha"}
+  if(r==="ok")meus[s]={ids:[id],d,h,de,ate:Date.now()+72e5};
+  else if(r!=="falha")meus[s].ids=ids;
+  guarda();
+  if(r==="ocupado"||r==="invalido"){w.close();await carrega();enviando=false;if(e.s===s&&e.d===d&&e.h===h)e.h=null;ajusta();desenha();avisa("Esse horário não está mais disponível. Escolha outro, por favor.");return}
+  // "limite" (muitos pedidos) ou "falha": não reserva, mas a cliente ainda fala com o salão pelo WhatsApp
+  w.location.href=link;await carrega();enviando=false;ajusta();desenha();
+  if(r==="ok"){
+    const ate=new Date(meus[s].ate).toLocaleTimeString("pt-BR",{timeZone:"America/Recife",hour:"2-digit",minute:"2-digit"});
+    avisa(`${de?"Horário trocado":"Horário guardado"}: ${SERV.find(x=>x.id===s).nome}, ${dma(d)} às ${h}. Envie a mensagem no WhatsApp até ${ate} para o salão confirmar.`,true);
+  }else avisa(r==="limite"?"Há muitos pedidos agora e este horário não foi reservado. Combine pela mensagem no WhatsApp.":naoDeu);
+}
+function ajusta(){if(!e.d||!horas(deChave(e.d)).length){e.d=primeiro();e.h=null;ver=mesDe(e.d)}}
+for(const i of["zap","zap2"])$(i).addEventListener("click",envia);
+const mesDe=k=>{const d=k?deChave(k):agora();return new Date(d.getFullYear(),d.getMonth(),1)};
+function muda(n){ver=new Date(ver.getFullYear(),ver.getMonth()+n,1);calendario()}
+function inicia(s){
+  if(s?.s&&SERV.some(x=>x.id===s.s)){e={s:s.s,d:s.d,h:s.h};$("nome").value=s.n||""}
+  ver=mesDe(e.d);ajusta();
+  $("servs").innerHTML=SERV.map(s=>`<label><input type="radio" name="serv" id="s-${s.id}" value="${s.id}"><span>${s.nome}</span></label>`).join("");
+  desenha();carrega().then(()=>{ajusta();desenha()});
+}
+$("servs").addEventListener("change",v=>{e.s=v.target.value;avisa("");ajusta();desenha()});
+$("hrs").addEventListener("change",v=>{e.h=v.target.value;avisa("");mensagem()});
+$("cal").addEventListener("click",v=>{const b=v.target.closest("button");if(!b)return;e.d=b.dataset.k;avisa("");desenha();$("cal").querySelector(`[data-k="${e.d}"]`)?.focus({preventScroll:true})});
+$("ant").addEventListener("click",()=>muda(-1));$("prox").addEventListener("click",()=>muda(1));
+$("nome").addEventListener("input",mensagem);
+$("form").addEventListener("submit",v=>v.preventDefault());
+document.querySelectorAll(".servs a").forEach(a=>a.addEventListener("click",()=>{e.s=a.dataset.id;avisa("");ajusta();desenha()}));
+addEventListener("online",atualiza);document.addEventListener("visibilitychange",()=>{if(!document.hidden)atualiza()});
+// mantém as escolhas quando a página é atualizada no visualizador do Claude; fora dele não faz nada
+funcionamento();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...e,n:$("nome").value}));
+hot?.ready?hot.ready(inicia):inicia(hot?.data);
+}
+</script>
+</body>
+</html>
